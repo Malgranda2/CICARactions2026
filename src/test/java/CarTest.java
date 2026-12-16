@@ -13,7 +13,7 @@ public class CarTest {
         Car car = new Car();
 
         //Metod för att lägga till registeringsnummer (t.ex. OMX123)
-        car.setRegNmbr(expected);
+        car.setRegNmbr(expected + "1");
 
         //Hämta registeringsnummer (spara som faktiskt resultat)
         actual = car.getRegNmbr();
@@ -26,7 +26,7 @@ public class CarTest {
     public void rejectsRegNmbrsThatArentSixCharactersLong() {
 
         String actual;
-        String regNmbr = "OMX1232";
+        String regNmbr = "OMX123";
         String expected = "ABC123";
         //Skapa ett objekt av Car + autogenerera Car
         Car car = new Car();
