@@ -20,7 +20,24 @@ public class CarTest {
         //Förväntat resultat (t.ex. OMX123)
         //Jämför förväntat och faktiskt resultat
         assertEquals(expected, actual);
+    }
 
+    @Test
+    public void rejectsRegNmbrsThatArentSixCharactersLong() {
 
+        String actual;
+        String regNmbr = "OMX1232";
+        String expected = "ABC123";
+        //Skapa ett objekt av Car + autogenerera Car
+        Car car = new Car();
+
+        //Metod för att lägga till registeringsnummer (t.ex. OMX123)
+        car.setRegNmbr(regNmbr);
+
+        //Hämta registeringsnummer (spara som faktiskt resultat)
+        actual = car.getRegNmbr();
+        //Förväntat resultat (t.ex. OMX123)
+        //Jämför förväntat och faktiskt resultat
+        assertEquals(expected, actual);
     }
 }
